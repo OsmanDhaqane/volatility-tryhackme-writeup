@@ -48,7 +48,7 @@ The investigation included:
 
 The complete walkthrough is available in:
 
-`volatility-tryhackme-writeup.pdf`
+[View the full PDF writeup](volatility-tryhackme-writeup.pdf)
 
 ## Disclaimer
 
